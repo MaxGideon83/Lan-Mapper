@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=LAN Mapper
+Comment=LAN network mapper and switch port finder
+Exec=lan-mapper
+Icon=network-workgroup
+Terminal=false
+Categories=Network;System;
